@@ -48,7 +48,12 @@ You can also contribute to the **documentation** (on the `docs` branch) by impro
 
 ## Citing Ohmpi
 
-If you use OhmPi for you work, please cite [this paper](https://www.sciencedirect.com/science/article/pii/S2468067220300316) as:
+If you use OhmPi for you work, please cite [this paper](https://www.sciencedirect.com/science/article/pii/S2468067226000714) as:
+
+    Rémi Clement, Arnaud Watlet, Guillaume Blanchy, Yannick Fargier, Arnold Imig, Jacques Deparis, Hélène Guyard, Olivier Kaufmann, Design and advances in OhmPi: an open hardware resistivity meter, HardwareX, Volume 27, 2026, e00811, ISSN 2468-0672, https://doi.org/10.1016/j.ohx.2026.e00811.
+
+
+For the previous versions please cite [this paper](https://www.sciencedirect.com/science/article/pii/S2468067220300316) as:
 
     Rémi Clement, Yannick Fargier, Vivien Dubois, Julien Gance, Emile Gros, Nicolas Forquet, OhmPi: An open source data logger for 
     dedicated applications of electrical resistivity imaging at the small and laboratory scale, HardwareX, Volume 8, 2020, e00122, ISSN 2468-0672, https://doi.org/10.1016/j.ohx.2020.e00122..
